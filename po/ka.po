@@ -1,0 +1,843 @@
+# Georgian translation for yp-tools.
+# Copyright (C) 2026 yp-tools's authors.
+# This file is distributed under the same license as the yp-tools package.
+# Ekaterine Papava <papava.e@gtu.ge>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: yp-tools 4.2.3\n"
+"Report-Msgid-Bugs-To: kukuk@linux-nis.org\n"
+"POT-Creation-Date: 2018-03-27 15:42+0200\n"
+"PO-Revision-Date: 2026-03-26 15:07+0100\n"
+"Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
+"Language-Team: Georgian <(nothing)>\n"
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
+
+#: lib/nicknames.c:61
+#, c-format
+msgid "nickname file %s does not exist.\n"
+msgstr "მეტსახელის ფაილი %s არ არსებობს.\n"
+
+#: lib/nicknames.c:93 lib/nicknames.c:102
+#, c-format
+msgid "Bogus entry in line %d: %s\n"
+msgstr "გაურკვეველი ჩანაწერი ხაზზე %d: %s\n"
+
+#: lib/nicknames.c:150
+#, c-format
+msgid "Use \"%s\"\tfor map \"%s\"\n"
+msgstr "\"%s\"-ის გამოყენება\tასახვისთვის \"%s\"\n"
+
+#: src/domainname.c:45 src/ypcat.c:42 src/ypmatch.c:43 src/yppasswd.c:67
+#: src/yppoll.c:50 src/ypset.c:54 src/yptest.c:58 src/ypwhich.c:59
+#, c-format
+msgid ""
+"Copyright (C) %s Thorsten Kukuk.\n"
+"This is free software; see the source for copying conditions.  There is NO\n"
+"warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n"
+msgstr ""
+"საავტორო უფლებები დაცულია (c) %s თორსტენ კუკუკი.\n"
+"This is free software; see the source for copying conditions.  There is NO\n"
+"warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n"
+
+#: src/domainname.c:56
+#, c-format
+msgid "Usage: %s [domain]\n"
+msgstr "გამოყენება: %s [დომენი]\n"
+
+#: src/domainname.c:63
+msgid ""
+"domainname - set or display name of current domain\n"
+"\n"
+msgstr ""
+"domainname - მიმდინარე დომენის დაყენება, ან სახელის ჩვენება\n"
+"\n"
+
+#: src/domainname.c:65 src/domainname.c:78 src/ypcat.c:72 src/ypmatch.c:70
+#: src/yppasswd.c:102 src/yppasswd.c:113 src/yppasswd.c:125 src/yppoll.c:75
+#: src/ypset.c:77 src/yptest.c:88 src/ypwhich.c:89
+msgid "  -?, --help     Give this help list\n"
+msgstr "  -?, --help     ამ დახმარების სიის მღება\n"
+
+#: src/domainname.c:66 src/domainname.c:79 src/ypcat.c:73 src/ypmatch.c:71
+#: src/yppasswd.c:103 src/yppasswd.c:114 src/yppasswd.c:126 src/yppoll.c:76
+#: src/ypset.c:78 src/yptest.c:89 src/ypwhich.c:90
+msgid "      --usage    Give a short usage message\n"
+msgstr "      --usage    გამოყენების მოკლე შეტყობინების მიღება\n"
+
+#: src/domainname.c:67 src/domainname.c:80 src/ypcat.c:74 src/ypmatch.c:72
+#: src/yppasswd.c:104 src/yppasswd.c:115 src/yppasswd.c:127 src/yppoll.c:77
+#: src/ypset.c:79 src/yptest.c:90 src/ypwhich.c:91
+msgid "      --version  Print program version\n"
+msgstr "      --version  პროგრამის ვერსიის გამოტანა\n"
+
+#: src/domainname.c:75
+#, c-format
+msgid ""
+"%s - set or display name of current NIS domain\n"
+"\n"
+msgstr ""
+"%s - set მიმდინარე NIS დომენის დაყენება, ან სახელის ჩვენება\n"
+"\n"
+
+#: src/domainname.c:88 src/ypcat.c:83 src/ypmatch.c:82 src/yppasswd.c:141
+#: src/yppoll.c:87 src/ypset.c:89 src/yptest.c:99 src/ypwhich.c:101
+#, c-format
+msgid "Try `%s --help' or `%s --usage' for more information.\n"
+msgstr "მეტი ინფორმაციისთვის სცადეთ '%s --help' ან '%s --usage'.\n"
+
+#: src/ypcat.c:47 src/yptest.c:63
+#, c-format
+msgid "Written by %s.\n"
+msgstr "ავტორი: %s.\n"
+
+#: src/ypcat.c:53
+msgid "Usage: ypcat [-kt] [-d domain] [-h hostname] mapname | -x\n"
+msgstr "გამოყენება: ypcat [-kt] [-d დომენი] [-h ჰოსტისსახელი] ასახვისსახელი| -x\n"
+
+#: src/ypcat.c:61
+msgid ""
+"ypcat - print values of all keys in a NIS database\n"
+"\n"
+msgstr ""
+"ypcat - NIS მონაცემთა ბაზაში არსებული ყველა გასაღების მნიშვნელობის გამოტანა\n"
+"\n"
+
+#: src/ypcat.c:63 src/ypmatch.c:64 src/yppoll.c:73 src/ypset.c:74
+#: src/yptest.c:79 src/ypwhich.c:80
+msgid "  -d domain      Use 'domain' instead of the default domain\n"
+msgstr "  -d domain      მითითებული დომენის გამოყენება ნაგულისხმევის მაგიერ\n"
+
+#: src/ypcat.c:65 src/yptest.c:81
+msgid "  -h hostname    Query ypserv on 'hostname' instead the current one\n"
+msgstr "  -h hostname    ypserv-ის გამოთხოვა მითითებულ ჰოსტზე მიმდინარეს მაგიერ\n"
+
+#: src/ypcat.c:67 src/ypmatch.c:66
+msgid "  -k             Display map keys\n"
+msgstr "  -k             ასახვის გასაღებების ჩვენება\n"
+
+#: src/ypcat.c:69 src/ypmatch.c:67 src/ypwhich.c:84
+msgid "  -t             Inhibits map nickname translation\n"
+msgstr "  -t             გამორთავს ასახვის მეტსახელის თარგმნას\n"
+
+#: src/ypcat.c:70 src/ypmatch.c:68 src/ypwhich.c:86
+msgid "  -x             Display the map nickname translation table\n"
+msgstr "  -x             ასახვიდან მეტსახელზე თარგმანის ცხრილის გამოტანა\n"
+
+#: src/ypcat.c:207 src/ypmatch.c:171 src/yppasswd.c:663 src/yppoll.c:163
+#: src/ypset.c:267 src/ypwhich.c:398
+#, c-format
+msgid "%s: can't get local yp domain: %s\n"
+msgstr "%s: ლოკალური yp დომენის მიღება შეუძლებელია: %s\n"
+
+#: src/ypcat.c:230 src/ypmatch.c:203 src/ypwhich.c:432
+#, c-format
+msgid "No running ypbind\n"
+msgstr "გაშვებული ypbind-ის გარეშე\n"
+
+#: src/ypcat.c:233
+#, c-format
+msgid "No such map %s. Reason: %s\n"
+msgstr "ასახვა %s არ არსებობს. მიზეზი: %s\n"
+
+#: src/ypmatch.c:54
+msgid "Usage: ypmatch [-d domain] [-kt] key ... mapname | -x\n"
+msgstr "გამოყენება: ypmatch [-d დომენი] [-kt] გასაღები ... ასახვისსახელი | -x\n"
+
+#: src/ypmatch.c:62
+msgid ""
+"ypmatch - print the values of one or more keys from a NIS map\n"
+"\n"
+msgstr ""
+"ypmatch - ერთი, ან მეტი გასაღების მნიშვნელობის გამოტანა NIS ასახვიდან\n"
+"\n"
+
+#: src/ypmatch.c:206
+#, c-format
+msgid "Can't match key %s in map %s. Reason: %s\n"
+msgstr "გასაღები %s ასახვაში %s არ ემთხვევა. მიზეზი: %s\n"
+
+#: src/yppasswd.c:78
+msgid "Usage: yppasswd [-f] [-l] [-p] [User]\n"
+msgstr "გამოყენება: yppasswd [-f] [-l] [-p] [მომხმარებელი]\n"
+
+#: src/yppasswd.c:84
+msgid "Usage: ypchsh [User]\n"
+msgstr "გამოყენება: ypchsh [მომხმარებელი]\n"
+
+#: src/yppasswd.c:90
+msgid "Usage: ypchfn [User]\n"
+msgstr "გამოყენება: ypchfn [მომხმარებელი]\n"
+
+#: src/yppasswd.c:97
+msgid ""
+"yppasswd - change your password in the NIS database\n"
+"\n"
+msgstr ""
+"yppasswd - თქვენი პაროლის შეცვლა NIS მონაცემთა ბაზაში\n"
+"\n"
+
+#: src/yppasswd.c:99
+msgid "  -f             Change GECOS field information\n"
+msgstr "  -f             GECOS ველის ინფორმაციის შეცვლა\n"
+
+#: src/yppasswd.c:100
+msgid "  -l             Change the login shell\n"
+msgstr "  -l             შესვლის გარსის შეცვლა\n"
+
+#: src/yppasswd.c:101
+msgid "  -p             Change the password\n"
+msgstr "  -p             პაროლის შეცვლა\n"
+
+#: src/yppasswd.c:111
+msgid ""
+"ypchsh - change the shell in the NIS database\n"
+"\n"
+msgstr ""
+"ypchsh - გარსის შეცვლა NIS მონაცემთა ბაზაში\n"
+"\n"
+
+#: src/yppasswd.c:122
+msgid ""
+"ypchfn - change the GECOS information in the NIS database\n"
+"\n"
+msgstr ""
+"ypchfn - GECOS ინფორმაციის შეცვლა NIS მონაცემთა ბაზაში\n"
+"\n"
+
+#: src/yppasswd.c:160
+#, c-format
+msgid "%s: can't find the master ypserver: %s\n"
+msgstr "%s: ძირითადი ypserver-ის სერვერის აღმოჩენა შეუძლებელია: %s\n"
+
+#: src/yppasswd.c:189
+#, c-format
+msgid "%s: rpcb_getaddr (%s) failed!\n"
+msgstr "%s: rpcb_getaddr (%s) ჩავარდა!\n"
+
+#: src/yppasswd.c:197
+#, c-format
+msgid "Cannot find suitable transport for protocol 'udp'\n"
+msgstr "შესაფერისი ტრანსპორტი პროტოკოლისთვის 'udp' აღმოჩენილი არაა\n"
+
+#: src/yppasswd.c:207
+#, c-format
+msgid "%s: yppasswdd not running on NIS master host (\"%s\").\n"
+msgstr "%s: yppasswdd NIS-ის ძირითად ჰოსტზე (\"%s\") გაშვებული არაა.\n"
+
+#: src/yppasswd.c:214
+#, c-format
+msgid "%s: yppasswd daemon running on illegal port (\"%s\").\n"
+msgstr "%s: yppasswd დემონი გაშვებულია დაუშვებელ პორტზე (\"%s\").\n"
+
+#: src/yppasswd.c:231
+msgid "No more"
+msgstr "მეტი აღარ"
+
+#: src/yppasswd.c:234
+msgid "True"
+msgstr "ჭეშმარიტი"
+
+#: src/yppasswd.c:237
+msgid "False"
+msgstr "მცდარი"
+
+#: src/yppasswd.c:240
+msgid "No such map"
+msgstr "ასეთი ასახვა არ არსებობს"
+
+#: src/yppasswd.c:243
+msgid "No such domain"
+msgstr "ასეთი დომენი არ არსებობს"
+
+#: src/yppasswd.c:246
+msgid "Bad operation"
+msgstr "ცუდი ოპერაცია"
+
+#: src/yppasswd.c:249
+msgid "Database bad"
+msgstr "მონაცემთა ბაზა დაზიანებულია"
+
+#: src/yppasswd.c:252
+msgid "Bad arguments"
+msgstr "არასწორი არგუმენტები"
+
+#: src/yppasswd.c:255
+msgid "Version Mismatch"
+msgstr "ვერსია არ ემთხვევა"
+
+#: src/yppasswd.c:258
+msgid "Unknown error"
+msgstr "უცნობი შეცდომა"
+
+#: src/yppasswd.c:378
+#, c-format
+msgid "%s: no colons allowed in GECOS field... sorry.\n"
+msgstr "%s: ველში GECOS ორიწერტილი დაშვებული არაა ... უკაცრავად.\n"
+
+#: src/yppasswd.c:457
+msgid "The password must have at least 6 characters.\n"
+msgstr "პაროლი, სულ ცოტა, 6 სიმბოლოს უნდა შეიცავდეს.\n"
+
+#: src/yppasswd.c:471
+msgid "The password must have both upper and lowercase letters, or non-letters.\n"
+msgstr "პაროლი უნდა შეიცავდეს როგორც დიდ და პატარა ასოებს, ისე არა-ანბანის სიმბოლოებს.\n"
+
+#: src/yppasswd.c:482
+msgid "You cannot reuse the old password.\n"
+msgstr "პაროლს თავიდან ვერ გამოიყენებთ.\n"
+
+#: src/yppasswd.c:504
+msgid "Please don't use something like your username as password.\n"
+msgstr "გთხოვთ, ნუ გამოიყენებთ მომხმარებლის სახელის მსგავს პაროლს.\n"
+
+#: src/yppasswd.c:652
+#, c-format
+msgid ""
+"yppasswd is deprecated, use %s instead\n"
+"\n"
+msgstr ""
+"yppasswd მოძველებულია. გამოიყენეთ %s მის მაგიერ\n"
+"\n"
+
+#: src/yppasswd.c:655
+#, c-format
+msgid "Calling %s failed: %s\n"
+msgstr "%s-ის გამოძახება ჩავარდა: %s\n"
+
+#: src/yppasswd.c:676
+#, c-format
+msgid "%s: unknown user (uid=%ld).\n"
+msgstr "%s: უცნობი მომხმარებელი (uid=%ld).\n"
+
+#: src/yppasswd.c:686
+#, c-format
+msgid "%s: Only root may change account information for others\n"
+msgstr "%s: სხვებისთვის ანგარიშის ინფორმაციის შეცვლა, მხოლოდ, root-ს შეუძლია\n"
+
+#: src/yppasswd.c:703
+#, c-format
+msgid "Changing NIS account information for %s on %s.\n"
+msgstr "NIS ანგარიშის ინფორმაციის შეცვლა მომხმარებლისთვის %s %s-ზე.\n"
+
+#: src/yppasswd.c:714
+#, c-format
+msgid "Please enter root password:"
+msgstr "შეიყვანეთ root-ის პაროლი:"
+
+#: src/yppasswd.c:716
+#, c-format
+msgid "Please enter %spassword:"
+msgstr "შეყვანეთ %s პაროლი:"
+
+#: src/yppasswd.c:717
+msgid "old "
+msgstr "ძველი "
+
+#: src/yppasswd.c:743
+#, c-format
+msgid "Sorry.\n"
+msgstr "უკაცრავად.\n"
+
+#: src/yppasswd.c:760
+#, c-format
+msgid "Changing NIS password for %s on %s.\n"
+msgstr "NIS პაროლის შეცვლა მომხმარებლისთვის %s %s-ზე.\n"
+
+#: src/yppasswd.c:768
+msgid ""
+"Too many tries. Aborted.\n"
+"Password unchanged.\n"
+msgstr ""
+"მეტისმეტად ბევრი ცდა. მუშაობა შეწყდა.\n"
+"პაროლი არ შეცვლილვა.\n"
+
+#: src/yppasswd.c:773
+msgid "Please enter new password:"
+msgstr "შეიყვანეთ ახალი პაროლი:"
+
+#: src/yppasswd.c:776
+#, c-format
+msgid "Password unchanged.\n"
+msgstr "პაროლი არ შეცვლილა.\n"
+
+#: src/yppasswd.c:787
+#, c-format
+msgid "Not a valid password: %s.\n"
+msgstr "არასწორი პაროლი: %s.\n"
+
+#: src/yppasswd.c:797
+msgid "Please retype new password:"
+msgstr "გაიმეორეთ ახალი პაროლი:"
+
+#: src/yppasswd.c:802
+#, c-format
+msgid "Mismatch - password unchanged.\n"
+msgstr "არ ემთხვევა - პაროლი არ შეცვლილა.\n"
+
+#: src/yppasswd.c:845
+#, c-format
+msgid ""
+"\n"
+"Changing full name for %s on %s.\n"
+"To accept the default, simply press return. To enter an empty\n"
+"field, type the word \"none\".\n"
+msgstr ""
+"\n"
+"სრული სახელის შეცვლა %s-ისთვის %s-ზე.\n"
+"ნაგულისხმევის მისაღებად, უბრალოდ, დააჭირეთ ღილაკს Enter. \n"
+"ცარიელი ველის შესაყვანად აკრიფეთ სიტყვა \"none\".\n"
+"\n"
+
+#: src/yppasswd.c:853
+msgid "Name"
+msgstr "სახელი"
+
+#: src/yppasswd.c:857
+msgid "Location"
+msgstr "მდებარეობა"
+
+#: src/yppasswd.c:861
+msgid "Office Phone"
+msgstr "ოფისის ტელეფონი"
+
+#: src/yppasswd.c:865
+msgid "Home Phone"
+msgstr "სახლის ტელეფონი"
+
+#: src/yppasswd.c:879
+#, c-format
+msgid ""
+"\n"
+"Changing login shell for %s on %s.\n"
+"To accept the default, simply press return. To use the\n"
+"system's default shell, type the word \"none\".\n"
+msgstr ""
+"\n"
+"შესვლის გარსის ცვლილება %s-ისთვის %s-ზე.\n"
+"ნაგულისხმევის მისაღებად, უბრალოდ, დააჭირეთ ღილაკს Enter.\n"
+"სისტემის ნაგულისხმევი გარსის გამოსაყენებლად აკრიფეთ სიტყვა 'none'.\n"
+"\n"
+
+#: src/yppasswd.c:884
+msgid "Login shell"
+msgstr "შესვლს გარსი"
+
+#: src/yppasswd.c:906
+msgid "Error while changing the NIS password."
+msgstr "შეცდომა NIS პაროლის შეცვლისას."
+
+#: src/yppasswd.c:908
+#, c-format
+msgid ""
+"\n"
+"The NIS password has not been changed on %s.\n"
+"\n"
+msgstr ""
+"\n"
+"%s-ზე NIS-ის პაროლი არ შეცვლილა.\n"
+"\n"
+
+#: src/yppasswd.c:912
+#, c-format
+msgid ""
+"\n"
+"The NIS password has been changed on %s.\n"
+"\n"
+msgstr ""
+"\n"
+"%s-ზე NIS-ის პაროლი შეიცვალა.\n"
+"\n"
+
+#: src/yppasswd.c:921
+msgid "Error while changing the GECOS information."
+msgstr "GECOS ინფორმაციის შეცვლისას აღმოჩენილია შეცდომა."
+
+#: src/yppasswd.c:923
+#, c-format
+msgid ""
+"\n"
+"The GECOS information has not been changed on %s.\n"
+"\n"
+msgstr ""
+"\n"
+"%s-ზე GECOS ინფორმაცია არ შეცვლილა.\n"
+"\n"
+
+#: src/yppasswd.c:928
+#, c-format
+msgid ""
+"\n"
+"The GECOS information has been changed on %s.\n"
+"\n"
+msgstr ""
+"\n"
+"%s-ზე GECOS ინფორმაცია შეიცვალა.\n"
+"\n"
+
+#: src/yppasswd.c:937
+msgid "Error while changing the login shell."
+msgstr "შეცდომა შესვლის გარსის ცვლილებისას."
+
+#: src/yppasswd.c:939
+#, c-format
+msgid ""
+"\n"
+"The login shell has not been changed on %s.\n"
+"\n"
+msgstr ""
+"\n"
+"%s-ზე შესვლის გარსი არ შეცვლილა.\n"
+"\n"
+
+#: src/yppasswd.c:944
+#, c-format
+msgid ""
+"\n"
+"The login shell has been changed on %s.\n"
+"\n"
+msgstr ""
+"\n"
+"%s-ზე შესვლის გარსი შეიცვალა.\n"
+"\n"
+
+#: src/yppasswd.c:952
+msgid "Error while changing the NIS account information."
+msgstr "შეცდომა NIS ანგარიშის ინფორმაციის ცვლილებისას."
+
+#: src/yppasswd.c:955
+#, c-format
+msgid ""
+"\n"
+"The NIS account information has not been changed on %s.\n"
+"\n"
+msgstr ""
+"\n"
+"%s-ზე NIS ანგარიშის ინფორმაცია არ შეცვლილა.\n"
+"\n"
+
+#: src/yppasswd.c:960
+#, c-format
+msgid ""
+"\n"
+"The NIS account information has been changed on %s.\n"
+"\n"
+msgstr ""
+"\n"
+"%s-ზე NIS ანგარიშის ინფორმაცია შეიცვალა.\n"
+"\n"
+
+#: src/yppoll.c:61
+msgid "Usage: yppoll [-h host] [-d domain] mapname\n"
+msgstr "გამოყენება: yppoll [-h ჰოსტი] [-d დომენი] ასახვისსახელი\n"
+
+#: src/yppoll.c:69
+msgid ""
+"yppoll - return version and master server of a NIS map\n"
+"\n"
+msgstr ""
+"yppoll - NIS ასახვის ვერსიისა და ძირითადი სერვერის დაბრუნება\n"
+"\n"
+
+#: src/yppoll.c:72
+msgid "  -h host        Ask ypserv process at 'host'\n"
+msgstr "  -h host        ypserv-ის პროცესისთვის კითხვა 'host'-ზე\n"
+
+#: src/yppoll.c:188
+#, c-format
+msgid "Domain not bound\n"
+msgstr "დომენი მიბმული არაა\n"
+
+#: src/yppoll.c:231
+#, c-format
+msgid "Error getting NIS server (%i)\n"
+msgstr "NIS სერვერის მიღების შეცდომა (%i)\n"
+
+#: src/yppoll.c:239
+#, c-format
+msgid "Cannot contact %s, no NIS server running or wrong protocol?\n"
+msgstr "%s-ისთან კონტაქტი შეუძლებელია. NIS სერვერი გაშვებული არაა, ან პროტოკოლი არასწორია\n"
+
+#: src/yppoll.c:257
+#, c-format
+msgid "Can't create connection to %s.\n"
+msgstr "%s-ისთან კავშირის შექმნა შეუძლებელია.\n"
+
+#: src/yppoll.c:259 src/ypset.c:150 src/ypset.c:192
+msgid "Reason"
+msgstr "მიზეზი"
+
+#: src/yppoll.c:265
+#, c-format
+msgid "Domain %s is not supported by %s.\n"
+msgstr "დომენი %s %s-ის მიერ მხარდაჭერილი არაა.\n"
+
+#: src/yppoll.c:294
+msgid "Can't get any map parameter information.\n"
+msgstr "ასახვის პარამეტრების ინფორმაციის მიღება შეუძლებელია.\n"
+
+#: src/yppoll.c:296
+#, c-format
+msgid "Domain %s is supported.\n"
+msgstr "დომენი %s მხარდაჭერილი არაა.\n"
+
+#: src/yppoll.c:300
+#, c-format
+msgid "Can't get order number for map %s.\n"
+msgstr "მიმდევრობის ნომრის მიღება ასახვისთვის %s შეუძლებელია.\n"
+
+#: src/yppoll.c:301 src/yppoll.c:315
+#, c-format
+msgid "\tReason: %s\n"
+msgstr "\tმიზეზი: %s\n"
+
+#: src/yppoll.c:308
+#, c-format
+msgid "Map %s has order number %ld. [%s]\n"
+msgstr "ასახვას %s აქვს მიმდევრობის ნომერი %ld. [%s]\n"
+
+#: src/yppoll.c:314
+#, c-format
+msgid "Can't get master for map %s.\n"
+msgstr "შეუძლებელია ძირითადის მიღება ასახვისთვის %s.\n"
+
+#: src/yppoll.c:318
+#, c-format
+msgid "The master server is %s.\n"
+msgstr "მთავარი სერვერია %s.\n"
+
+#: src/ypset.c:65
+msgid "Usage: ypset [-d domain] [-h hostname] server\n"
+msgstr "გამოყენება: ypset [-d დომენი] [-h ჰოსტისსახელი] სერვერი\n"
+
+#: src/ypset.c:72
+msgid ""
+"ypset - bind ypbind to a particular NIS server\n"
+"\n"
+msgstr ""
+"ypset - ypbind-ის მიბმა კონკრეტულ NIS სერვერზე\n"
+"\n"
+
+#: src/ypset.c:76
+msgid "  -h hostname    Set ypbind's binding on 'hostname'\n"
+msgstr "  -h hostname    ypbind-ის მიბმის დაყენება 'hostname'-ზე\n"
+
+#: src/ypset.c:109 src/ypset.c:178
+#, c-format
+msgid "%s not running ypserv.\n"
+msgstr "%s-ზე ypserv გაშვებული არაა.\n"
+
+#: src/ypset.c:120
+#, c-format
+msgid "can't find IPv4 address for %s\n"
+msgstr "%s-ისთვის IPv4 მისამართის აღმოჩენა შეუძლებელია\n"
+
+#: src/ypset.c:136 src/yptest.c:203 src/yptest.c:218
+#, c-format
+msgid "can't yp_bind: Reason: %s\n"
+msgstr "yp_bind შეუძლებელია: მიზეზი: %s\n"
+
+#: src/ypset.c:148 src/ypset.c:190
+#, c-format
+msgid "Cannot ypset for domain %s on host %s.\n"
+msgstr "ypset შეუძლებელია დომენისთვის %s ჰოსტზე %s.\n"
+
+#: src/yptest.c:69
+msgid "Usage: yptest [-q] [-d domain] [-h hostname] [-m map] [-u user]\n"
+msgstr "გამოყენება: yptest [-q] [-d დომენი] [-h ჰოსტისსახელი] [-m ასახვა] [-u მომხმარებელი]\n"
+
+#: src/yptest.c:77
+msgid ""
+"yptest - call different NIS routines to test configuration\n"
+"\n"
+msgstr ""
+"yptest - განსხვავებული NIS პროცედურების გამოძახება კონფიგურაციის შესამოწმებლად\n"
+"\n"
+
+#: src/yptest.c:83
+msgid "  -m map         Use this existing map for tests\n"
+msgstr "  -m map         ამ არსებული ასახვის გამოყენება შემოწმებებისთვის\n"
+
+#: src/yptest.c:84
+msgid "  -u user        Use the existing NIS user 'user' for tests\n"
+msgstr "  -u user        არსებული NIS მომხმარებლის 'user' გამოყენება შემოწმებებისთვის\n"
+
+#: src/yptest.c:86
+msgid "  -q             Be quiet, don't print messages\n"
+msgstr "  -q             ჩუმად ყოფნა. შეტყობინებების გარეშე\n"
+
+#: src/yptest.c:210
+#, c-format
+msgid "Used NIS server: %s\n"
+msgstr "გამოყენებული NIS სერვერი: %s\n"
+
+#: src/yptest.c:347
+msgid "ERROR: domainname is not set!\n"
+msgstr "შეცდომა: დომენის სახელი დაყენებული არაა!\n"
+
+#: src/yptest.c:352
+msgid "WARNING: domainname is not set!\n"
+msgstr "გაფრთხილება: დომენის სახელი დაყენებული არაა!\n"
+
+#: src/yptest.c:356
+#, c-format
+msgid "Configured domainname is \"%s\"\n"
+msgstr "მორგებული დომენის სახელია \"%s\"\n"
+
+#: src/yptest.c:361
+#, c-format
+msgid "Domainname which will be used due the test: \"%s\"\n"
+msgstr "დომენის სახელი, რომელიც შემოწმებისთვის იქნება გამოყენებული: \"%s\"\n"
+
+#: src/yptest.c:368
+#, c-format
+msgid "Use Protocol V1: "
+msgstr "V1 პროტოკოლის გამოყენება: "
+
+#: src/yptest.c:370
+#, c-format
+msgid "ypbind procotcol v1 test failed\n"
+msgstr "ypbind-ის v1 პროტოკოლის შემოწმება ჩავარდა\n"
+
+#: src/yptest.c:372
+#, c-format
+msgid "Use Protocol V2: "
+msgstr "V2 პროტოკოლის გამოყენება: "
+
+#: src/yptest.c:374
+#, c-format
+msgid "ypbind procotcol v2 test failed\n"
+msgstr "ypbind-ის v2 პროტოკოლის შემოწმება ჩავარდა\n"
+
+#: src/yptest.c:377
+#, c-format
+msgid "Use Protocol V3:\n"
+msgstr "V3 პროტოკოლის გამოყენება: \n"
+
+#: src/yptest.c:379
+#, c-format
+msgid "ypbind procotcol v3 test failed\n"
+msgstr "ypbind-ის v3 პროტოკოლის შემოწმება ჩავარდა\n"
+
+#: src/yptest.c:394 src/yptest.c:414 src/yptest.c:441 src/yptest.c:464
+#: src/yptest.c:484 src/yptest.c:510 src/yptest.c:532
+#, c-format
+msgid "ERROR: No running ypbind\n"
+msgstr "შეცდომა: გაშვებული ypbind-ის გარეშე.\n"
+
+#: src/yptest.c:398
+#, c-format
+msgid "WARNING: %s (Map %s, key %s)\n"
+msgstr "გაფრთხილება: %s (ასახვა %s, გასაღები %s)\n"
+
+#: src/yptest.c:418 src/yptest.c:447 src/yptest.c:468 src/yptest.c:488
+#: src/yptest.c:536
+#, c-format
+msgid "WARNING: %s (Map %s)\n"
+msgstr "გაფრთხილება: %s (ასახვა %s)\n"
+
+#: src/yptest.c:427
+#, c-format
+msgid "-- skipped --\n"
+msgstr "-- გამოტოვებულია --\n"
+
+#: src/yptest.c:514
+#, c-format
+msgid "WARNING: %s\n"
+msgstr "გაფრთხილება: %s\n"
+
+#: src/yptest.c:544
+#, c-format
+msgid "All tests passed\n"
+msgstr "ყველა შემოწმება წარმატებულია\n"
+
+#: src/yptest.c:546
+#, c-format
+msgid "%d tests failed\n"
+msgstr "%d შემოწმება ჩავარდა\n"
+
+#: src/ypwhich.c:70
+msgid "Usage: ypwhich [-d domain] [[-t] -m [mname]|[-Vn] hostname] | -x\n"
+msgstr "გამოყენება: ypwhich [-d დომენი] [[-t] -m [mname]|[-Vn] ჰოსტისსახელი] | -x\n"
+
+#: src/ypwhich.c:78
+msgid ""
+"ypwhich - return name of NIS server or map master\n"
+"\n"
+msgstr ""
+"ypwhich - აბრუნებს NIS სერვერის სახელს, ან ძირითად ასახვას\n"
+"\n"
+
+#: src/ypwhich.c:82
+msgid "  -m mname       Find the master NIS server for the map 'mname'\n"
+msgstr "  -m mname       ძირითადი NIS სერვერის პოვნა ასახვისთვის 'mname'\n"
+
+#: src/ypwhich.c:85
+msgid "  -V n           Version of ypbind, V3 is default\n"
+msgstr "  -V n           ypbind-ის ვერსია. ნაგულისხმევია V3\n"
+
+#: src/ypwhich.c:88
+msgid " --verbose       Verbose output of result\n"
+msgstr " --verbose       შედეგის დაწვრილებით გამოტანა\n"
+
+#: src/ypwhich.c:154 src/ypwhich.c:212
+#, c-format
+msgid ""
+"ypwhich: can't call ypbind on '%s'\n"
+"\t"
+msgstr ""
+"ypwhich: '%s'-ზე ypbind-ის გამოძახება შეუძლებელია\n"
+"\t"
+
+#: src/ypwhich.c:171 src/ypwhich.c:226
+#, c-format
+msgid ""
+"Error for domain '%s' from ypbind on '%s':\n"
+"\t%s\n"
+msgstr ""
+"შეცდომა დომენისთვის '%s' ypbind-დან '%s'-ზე:\n"
+"\t%s\n"
+
+#: src/ypwhich.c:267
+#, c-format
+msgid "ERROR: taddr2host failed!\n"
+msgstr "შეცდომა: taddr2host ჩავარდა!\n"
+
+#: src/ypwhich.c:273
+#, c-format
+msgid "Error: no server information gotten from ypbind on '%s'\n"
+msgstr "შეცდომა: ypbind-დან '%s'-ზე ინფორმაცია არ მიმიღია\n"
+
+#: src/ypwhich.c:281
+#, c-format
+msgid "Error: unsupported version (%i) from ypbind on '%s'\n"
+msgstr "შეცდომა: მხარდაუჭერელი ვერსია (%i) ypbind-დან '%s'-ზე\n"
+
+#: src/ypwhich.c:404
+#, c-format
+msgid "%s: no local yp domain set\n"
+msgstr "%s: ლოკალური yp დაყენებული არაა\n"
+
+#: src/ypwhich.c:436
+#, c-format
+msgid "Can't find master for map \"%s\". Reason: %s\n"
+msgstr "ასახვისთვის \"%s\" ძირითადის პოვნა შეუძლებელია. მიზეზი: %s\n"
+
+#: src/ypwhich.c:460
+#, c-format
+msgid "Can't find master for map %s. Reason: %s\n"
+msgstr "ასახვისთვის %s ძირითადის პოვნა შეუძლებელია. მიზეზი: %s\n"
+
+#: src/ypwhich.c:470
+#, c-format
+msgid "No running ypbind.\n"
+msgstr "გაშვებული ypbind-ის გარეშე.\n"
+
+#: src/ypwhich.c:474
+#, c-format
+msgid "Can't get map list for domain %s. Reason: %s\n"
+msgstr "ასახვების სიის მიღება შეუძლებელია დომენისთვის %s. მიზეზი: %s\n"
