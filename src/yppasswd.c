@@ -405,6 +405,7 @@ getfield (char *gecos, char *field, int size)
 #define MD5 1
 #define SHA_256 5
 #define SHA_512 6
+#define MODULAR -1
 
 static int
 get_hash_id (const char *password)
@@ -416,6 +417,8 @@ get_hash_id (const char *password)
     hash_id = SHA_256;
   else if (strncmp(password, "$6$", 3) == 0)
     hash_id = SHA_512;
+  else if (password[0] == '$')
+    hash_id = MODULAR;
   return hash_id;
 }
 
